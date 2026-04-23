@@ -5,6 +5,7 @@
 **Выполнила:** Екатерина Сабынина  
 **Группа:** 222  
 **Дата:** 06.04.2026  
+Репозиторий: https://github.com/EkaterinaSabunina/rabota5
 
 ## 1. Цель работы
 
@@ -76,8 +77,8 @@ py main.py
 
 ### 3.8 Интеграция с Git
 
-Проект загружен в репозиторий:
-![alt text](image-4.png)
+Проект загружен в репозиторий: https://github.com/EkaterinaSabunina/rabota5
+![alt text](image-1.png)
 
 ## 4. Выводы
 
